@@ -67,7 +67,7 @@ function App() {
       }
       return [...prev, { ...product, qty: 1 }];
     });
-  };
+  }
 
   const changeQty = (id, amount) => {
     setCart(prev =>
